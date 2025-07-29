@@ -1,0 +1,5 @@
+Welcome to the today wiki!
+# The URL is invalid (e.g., typos in the domain or path).
+## The server hosting the URL is down or not responding.
+### Network issues prevent access to the URL.
+The URL has been removed or redirected to a non-existent page.
